@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jhon Motorista Particular | Segurança e Conforto em Curitiba</title>
+    <meta name="description" content="Contrate o Jhon, motorista particular em Curitiba, e tenha corridas seguras, rápidas e personalizadas. Atendimento confiável para todas as idades, com preço justo e conforto." />
+    <meta name="keywords" content="motorista particular Curitiba, corrida segura Curitiba, transporte confiável PR, Uber particular Jhon, motorista de confiança Curitiba" />
+    <meta name="author" content="Uber Jhon" />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#0f172a', // Slate 900
+                primary: '#10b981', // Emerald 500
+                secondary: '#334155', // Slate 700
+                light: '#f8fafc', // Slate 50
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'bounce-slow': 'bounce 3s infinite',
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+      .hero-gradient {
+        background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1920&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-light text-slate-800 antialiased selection:bg-brand-primary selection:text-white">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-transparent">
+      <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="#" class="flex items-center space-x-2 group">
+          <div id="logo-bg" class="p-2 rounded-full bg-white text-brand-dark transition-colors duration-300">
+            <i data-lucide="car" class="w-6 h-6"></i>
+          </div>
+          <span id="logo-text" class="text-xl font-bold tracking-tight text-white transition-colors duration-300">
+            Jhon<span class="text-brand-primary">Driver</span>
+          </span>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#sobre" class="nav-link text-sm font-medium text-gray-200 hover:text-brand-primary transition-colors">Sobre</a>
+          <a href="#diferenciais" class="nav-link text-sm font-medium text-gray-200 hover:text-brand-primary transition-colors">Diferenciais</a>
+          <a href="#depoimentos" class="nav-link text-sm font-medium text-gray-200 hover:text-brand-primary transition-colors">Depoimentos</a>
+          <a href="#contato" class="bg-brand-primary hover:bg-emerald-600 text-white px-5 py-2 rounded-full font-semibold transition-transform hover:scale-105 shadow-lg flex items-center gap-2">
+            Agendar Agora
+          </a>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <button id="menu-btn" class="md:hidden text-brand-primary focus:outline-none">
+          <i data-lucide="menu" class="w-7 h-7" id="menu-icon"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white shadow-xl py-4 flex flex-col items-center space-y-4 md:hidden">
+        <a href="#sobre" class="mobile-link text-gray-800 font-medium text-lg hover:text-brand-primary">Sobre</a>
+        <a href="#diferenciais" class="mobile-link text-gray-800 font-medium text-lg hover:text-brand-primary">Diferenciais</a>
+        <a href="#depoimentos" class="mobile-link text-gray-800 font-medium text-lg hover:text-brand-primary">Depoimentos</a>
+        <a href="#contato" class="bg-brand-primary text-white px-8 py-3 rounded-full font-bold shadow-md w-3/4 text-center">Pedir Corrida</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center hero-gradient text-white px-4">
+      <div class="container mx-auto text-center z-10 max-w-4xl">
+        <div class="inline-flex items-center gap-2 bg-brand-primary/20 backdrop-blur-sm border border-brand-primary/40 px-4 py-1.5 rounded-full mb-6">
+          <i data-lucide="shield-check" class="w-4 h-4 text-brand-primary"></i>
+          <span class="text-sm font-medium tracking-wide text-brand-light">Transporte Seguro em Curitiba</span>
+        </div>
+        
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight drop-shadow-lg">
+          Sua viagem com <span class="text-brand-primary">segurança</span> e conforto começa aqui.
+        </h1>
+        
+        <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto leading-relaxed">
+          Esqueça os cancelamentos e a incerteza. Com o Jhon, você tem hora marcada, preço justo e a confiança de um profissional dedicado a você e sua família.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a href="#contato" class="w-full sm:w-auto bg-brand-primary hover:bg-emerald-600 text-white font-bold text-lg px-8 py-4 rounded-full transition-transform hover:scale-105 shadow-xl flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+            Peça sua corrida pelo WhatsApp
+          </a>
+          <a href="#sobre" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold text-lg px-8 py-4 rounded-full transition-all">
+            Conhecer o Jhon
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce opacity-70">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-20 bg-white">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          
+          <!-- Image Side -->
+          <div class="w-full md:w-1/2 relative">
+            <div class="absolute -top-4 -left-4 w-24 h-24 bg-brand-primary/20 rounded-full z-0"></div>
+            <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-brand-dark/10 rounded-full z-0"></div>
+            <!-- Updated Image: Professional Driver -->
+            <img 
+              src="jhon.jpg" 
+              alt="Jhon Motorista Profissional" 
+              class="relative z-10 w-full h-[500px] object-cover rounded-2xl shadow-2xl"
+              loading="lazy"
+            />
+            <div class="absolute bottom-8 left-8 z-20 bg-white p-4 rounded-xl shadow-lg border-l-4 border-brand-primary max-w-xs">
+              <p class="font-bold text-gray-800 text-lg">5 Anos de Experiência</p>
+              <p class="text-gray-500 text-sm">Mais de 5.000 corridas realizadas com 5 estrelas.</p>
+            </div>
+          </div>
+
+          <!-- Content Side -->
+          <div class="w-full md:w-1/2 space-y-6">
+            <h2 class="text-brand-primary font-bold tracking-wider uppercase text-sm">Quem é o Jhon?</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-brand-dark">Muito mais que um motorista, um parceiro de confiança.</h3>
+            
+            <p class="text-gray-600 leading-relaxed text-lg">
+              Olá! Eu sou o Jhon. Pai de família e morador de Curitiba há mais de 30 anos. Decidi trabalhar como motorista particular para oferecer algo que os aplicativos perderam: <strong>humanização e confiança</strong>.
+            </p>
+            
+            <p class="text-gray-600 leading-relaxed text-lg">
+              Meu foco é atender pessoas que valorizam a segurança, especialmente mulheres, idosos e famílias que precisam de transporte escolar ou viagens para o aeroporto sem surpresas desagradáveis.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+              <div class="flex items-start gap-3">
+                <div class="bg-emerald-100 p-2 rounded-lg text-emerald-600">
+                  <i data-lucide="user-check" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800">Perfil Verificado</h4>
+                  <p class="text-sm text-gray-500">Documentação e antecedentes checados.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="bg-emerald-100 p-2 rounded-lg text-emerald-600">
+                  <i data-lucide="heart" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800">Cuidado Especial</h4>
+                  <p class="text-sm text-gray-500">Atenção redobrada com crianças e idosos.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="bg-emerald-100 p-2 rounded-lg text-emerald-600">
+                  <i data-lucide="map-pin" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800">Conhece Curitiba</h4>
+                  <p class="text-sm text-gray-500">Rotas inteligentes para fugir do trânsito.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="diferenciais" class="py-20 bg-brand-light">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 max-w-3xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Por que escolher o Uber Jhon?</h2>
+          <p class="text-gray-600 text-lg">
+            Ofereço uma experiência superior aos aplicativos tradicionais, focando no que realmente importa: você.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div class="bg-emerald-50 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="shield" class="w-8 h-8 text-brand-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-dark mb-3">Segurança Total</h3>
+            <p class="text-gray-500 leading-relaxed">Monitoramento em tempo real e foco absoluto na segurança dos passageiros.</p>
+          </div>
+          <!-- Feature 2 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div class="bg-emerald-50 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="clock" class="w-8 h-8 text-brand-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-dark mb-3">Pontualidade</h3>
+            <p class="text-gray-500 leading-relaxed">Seu tempo é precioso. Chego com antecedência para você nunca se atrasar.</p>
+          </div>
+          <!-- Feature 3 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div class="bg-emerald-50 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="dollar-sign" class="w-8 h-8 text-brand-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-dark mb-3">Preço Justo</h3>
+            <p class="text-gray-500 leading-relaxed">Sem tarifa dinâmica surpresa. Valores combinados previamente pelo WhatsApp.</p>
+          </div>
+          <!-- Feature 4 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div class="bg-emerald-50 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="calendar" class="w-8 h-8 text-brand-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-dark mb-3">Agendamento</h3>
+            <p class="text-gray-500 leading-relaxed">Reserve suas corridas importantes (aeroporto, médicos, eventos) com antecedência.</p>
+          </div>
+          <!-- Feature 5 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div class="bg-emerald-50 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="smile" class="w-8 h-8 text-brand-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-dark mb-3">Cordialidade</h3>
+            <p class="text-gray-500 leading-relaxed">Atendimento educado, respeitoso e profissional. O clima do carro é você quem decide.</p>
+          </div>
+          <!-- Feature 6 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div class="bg-emerald-50 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="music" class="w-8 h-8 text-brand-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-dark mb-3">Conforto</h3>
+            <p class="text-gray-500 leading-relaxed">Carro sempre limpo, higienizado, com ar-condicionado, água e música de sua preferência.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="depoimentos" class="py-20 bg-brand-dark text-white relative overflow-hidden">
+      <!-- Background decoration -->
+      <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+         <div class="absolute top-10 right-10 w-64 h-64 bg-brand-primary rounded-full blur-3xl"></div>
+         <div class="absolute bottom-10 left-10 w-80 h-80 bg-blue-500 rounded-full blur-3xl"></div>
+      </div>
+
+      <div class="container mx-auto px-4 relative z-10">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">O que dizem meus passageiros</h2>
+          <p class="text-gray-300 text-lg">Histórias reais de quem confia no meu trabalho.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-brand-primary transition-colors">
+            <div class="flex gap-1 text-yellow-400 mb-4">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-gray-300 mb-6 italic leading-relaxed">"O Jhon é extremamente profissional. Leva meus filhos para a escola toda semana e eu fico tranquila sabendo que estão em boas mãos. Recomendo de olhos fechados!"</p>
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&h=200&auto=format&fit=crop" alt="Mariana Silva" class="w-12 h-12 rounded-full object-cover border-2 border-brand-primary" />
+              <div>
+                <h4 class="font-bold text-white">Mariana Silva</h4>
+                <span class="text-xs text-brand-primary uppercase tracking-wide">Empresária</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-brand-primary transition-colors">
+            <div class="flex gap-1 text-yellow-400 mb-4">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-gray-300 mb-6 italic leading-relaxed">"Uso para ir ao aeroporto Afonso Pena. Pontualidade britânica e carro sempre impecável. Muito melhor que depender da sorte nos aplicativos."</p>
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200&h=200&auto=format&fit=crop" alt="Ricardo Mendes" class="w-12 h-12 rounded-full object-cover border-2 border-brand-primary" />
+              <div>
+                <h4 class="font-bold text-white">Ricardo Mendes</h4>
+                <span class="text-xs text-brand-primary uppercase tracking-wide">Advogado</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-brand-primary transition-colors">
+            <div class="flex gap-1 text-yellow-400 mb-4">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-gray-300 mb-6 italic leading-relaxed">"Sempre que saio à noite com minhas amigas, chamamos o Jhon. Ele espera a gente entrar em casa antes de ir embora. Essa segurança não tem preço."</p>
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&h=200&auto=format&fit=crop" alt="Ana Costa" class="w-12 h-12 rounded-full object-cover border-2 border-brand-primary" />
+              <div>
+                <h4 class="font-bold text-white">Ana Costa</h4>
+                <span class="text-xs text-brand-primary uppercase tracking-wide">Estudante</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (Updated: Simple Button Only) -->
+    <section id="contato" class="py-20 bg-white">
+      <div class="container mx-auto px-4 max-w-4xl">
+        <div class="bg-brand-primary rounded-3xl p-8 md:p-16 shadow-2xl text-center text-white flex flex-col items-center">
+          
+          <h2 class="text-3xl md:text-5xl font-bold mb-6">Pronto para ir?</h2>
+          <p class="text-emerald-100 text-lg mb-10 leading-relaxed max-w-2xl">
+            Não perca tempo preenchendo formulários. Clique no botão abaixo e fale diretamente comigo no WhatsApp para combinar sua corrida agora mesmo.
+          </p>
+          
+          <a href="https://wa.me/5541999999999?text=Ol%C3%A1%20Jhon!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento%20para%20uma%20corrida." target="_blank"
+            class="w-full sm:w-auto bg-brand-dark hover:bg-slate-800 text-white font-bold text-xl py-5 px-10 rounded-full transition-all flex items-center justify-center gap-3 group shadow-xl hover:scale-105"
+          >
+            <i data-lucide="message-circle" class="w-7 h-7"></i>
+            <span>Chamar no WhatsApp</span>
+          </a>
+
+          <div class="flex items-center gap-2 text-emerald-100/80 mt-8">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span class="font-medium">(41) 99999-9999</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+          
+          <div class="text-center md:text-left">
+            <h3 class="text-2xl font-bold text-white mb-2">Jhon<span class="text-brand-primary">Driver</span></h3>
+            <p class="text-sm">Transporte particular com segurança e qualidade em Curitiba/PR.</p>
+          </div>
+
+          <div class="flex gap-6">
+            <a href="#" class="hover:text-brand-primary transition-colors"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+            <a href="#" class="hover:text-brand-primary transition-colors"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+            <a href="#" class="hover:text-brand-primary transition-colors"><i data-lucide="message-circle" class="w-6 h-6"></i></a>
+          </div>
+        </div>
+
+        <div class="border-t border-slate-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center text-xs gap-4">
+          <p>&copy; <span id="year">2024</span> Uber Jhon. Todos os direitos reservados.</p>
+          <div class="flex gap-4">
+            <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+            <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a 
+      href="https://wa.me/5541999999999" 
+      target="_blank" 
+      rel="noopener noreferrer"
+      class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-transform hover:scale-110 hover:-translate-y-1 animate-bounce-slow"
+      aria-label="Fale conosco no WhatsApp"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+    </a>
+
+    <!-- UI Scripts (Minimal Vanilla JS) -->
+    <script>
+      // Initialize Icons
+      lucide.createIcons();
+
+      // Update Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+      const menuIcon = document.getElementById('menu-icon');
+
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+            mobileMenu.classList.remove('hidden');
+            // Change menu icon to X is redundant here but we could
+        } else {
+            mobileMenu.classList.add('hidden');
+        }
+      });
+
+      // Close menu when clicking links
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // Navbar Scroll Effect
+      const navbar = document.getElementById('navbar');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const logoText = document.getElementById('logo-text');
+      const logoBg = document.getElementById('logo-bg');
+      const menuBtnIcon = document.getElementById('menu-btn'); // For mobile icon color
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+          navbar.classList.add('bg-white', 'shadow-md', 'py-2');
+          navbar.classList.remove('bg-transparent', 'py-4');
+          
+          logoText.classList.remove('text-white');
+          logoText.classList.add('text-brand-dark');
+          
+          logoBg.classList.remove('bg-white', 'text-brand-dark');
+          logoBg.classList.add('bg-brand-primary', 'text-white');
+          
+          navLinks.forEach(link => {
+            link.classList.remove('text-gray-200');
+            link.classList.add('text-gray-700');
+          });
+
+          // Adjust mobile menu icon color if needed, though brand-primary is already set
+        } else {
+          navbar.classList.remove('bg-white', 'shadow-md', 'py-2');
+          navbar.classList.add('bg-transparent', 'py-4');
+          
+          logoText.classList.add('text-white');
+          logoText.classList.remove('text-brand-dark');
+          
+          logoBg.classList.add('bg-white', 'text-brand-dark');
+          logoBg.classList.remove('bg-brand-primary', 'text-white');
+          
+          navLinks.forEach(link => {
+            link.classList.add('text-gray-200');
+            link.classList.remove('text-gray-700');
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
